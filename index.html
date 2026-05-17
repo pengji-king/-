@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鹃湖毓秀共莒溪 — 2025年浙江大学国际校区赴温州苍南社会实践</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+    color: #333;
+    line-height: 1.8;
+    background: #fafaf8;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #1a3a5c 0%, #2d6a8a 40%, #4a90a4 70%, #8bb8c4 100%);
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('images/01-aerial-school.jpg') center/cover no-repeat;
+    opacity: 0.35;
+  }
+  .hero-content {
+    position: relative; z-index: 1;
+    text-align: center; color: #fff;
+    padding: 2rem;
+    max-width: 800px;
+  }
+  .hero-content h1 { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; letter-spacing: .05em; text-shadow: 0 2px 20px rgba(0,0,0,.3); }
+  .hero-content .subtitle { font-size: clamp(1rem, 2vw, 1.4rem); margin-top: 1rem; opacity: .92; font-weight: 300; }
+  .hero-content .meta { margin-top: 2rem; font-size: .95rem; opacity: .78; }
+  .scroll-hint { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: #fff; opacity: .7; font-size: .85rem; animation: bounce 2s infinite; }
+  @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-8px); } }
+
+  /* ── Sections ── */
+  section { padding: 5rem 2rem; }
+  .section-inner { max-width: 960px; margin: 0 auto; }
+  .section-label { font-size: .85rem; text-transform: uppercase; letter-spacing: .15em; color: #4a90a4; margin-bottom: .5rem; }
+  .section-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: #1a3a5c; margin-bottom: 1.5rem; }
+  .section-title::after { content: ""; display: block; width: 48px; height: 3px; background: #4a90a4; margin-top: .75rem; border-radius: 2px; }
+  .section-text { font-size: 1.05rem; color: #555; margin-bottom: 1.2rem; }
+
+  /* ── Stats ── */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1.5rem; margin: 2.5rem 0; }
+  .stat { text-align: center; padding: 1.5rem 1rem; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+  .stat-num { font-size: 2.2rem; font-weight: 700; color: #2d6a8a; }
+  .stat-label { font-size: .9rem; color: #888; margin-top: .3rem; }
+
+  /* ── Photo Grid ── */
+  .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin: 2rem 0; }
+  .photo-grid img { width: 100%; height: 240px; object-fit: cover; border-radius: 8px; cursor: pointer; transition: transform .2s; }
+  .photo-grid img:hover { transform: scale(1.02); }
+  .photo-caption { font-size: .85rem; color: #888; text-align: center; margin-top: .3rem; }
+
+  /* ── Course Cards ── */
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+  .course-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+  .course-card img { width: 100%; height: 200px; object-fit: cover; }
+  .course-card .card-body { padding: 1.5rem; }
+  .course-card h3 { font-size: 1.2rem; color: #1a3a5c; margin-bottom: .5rem; }
+  .course-card p { font-size: .95rem; color: #666; }
+
+  /* ── Timeline ── */
+  .timeline { position: relative; padding: 1rem 0; margin: 2rem 0; }
+  .timeline::before { content: ""; position: absolute; left: 20px; top: 0; bottom: 0; width: 3px; background: #4a90a4; border-radius: 2px; }
+  .tl-item { position: relative; padding-left: 56px; margin-bottom: 2rem; }
+  .tl-item::before { content: ""; position: absolute; left: 10px; top: 6px; width: 22px; height: 22px; background: #4a90a4; border-radius: 50%; border: 4px solid #d4e8ed; }
+  .tl-item h4 { font-size: 1.05rem; color: #1a3a5c; }
+  .tl-item p { font-size: .95rem; color: #666; margin-top: .3rem; }
+
+  /* ── Quote ── */
+  .quote-block { background: linear-gradient(135deg, #edf4f7, #e8f0f3); border-left: 4px solid #4a90a4; padding: 2rem; margin: 2.5rem 0; border-radius: 0 8px 8px 0; }
+  .quote-block blockquote { font-size: 1.1rem; color: #1a3a5c; font-style: italic; }
+  .quote-block .attribution { font-size: .9rem; color: #888; margin-top: .75rem; }
+
+  /* ── Footer ── */
+  footer { text-align: center; padding: 3rem 2rem; color: #999; font-size: .85rem; border-top: 1px solid #eee; }
+  footer a { color: #4a90a4; text-decoration: none; }
+
+  /* ── Lightbox ── */
+  .lightbox { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.92); cursor: pointer; }
+  .lightbox.active { display: flex; align-items: center; justify-content: center; }
+  .lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 4px; }
+
+  /* ── Nav ── */
+  .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: .8rem 2rem; transition: background .3s; }
+  .nav.scrolled { background: rgba(255,255,255,.95); box-shadow: 0 1px 8px rgba(0,0,0,.08); }
+  .nav.scrolled a { color: #1a3a5c; }
+  .nav-inner { max-width: 960px; margin: 0 auto; display: flex; justify-content: flex-end; gap: 1.5rem; }
+  .nav a { color: rgba(255,255,255,.85); text-decoration: none; font-size: .9rem; transition: color .2s; }
+  .nav a:hover { color: #fff; }
+  .nav.scrolled a:hover { color: #4a90a4; }
+
+  @media (max-width: 640px) {
+    section { padding: 3rem 1.2rem; }
+    .nav { padding: .6rem 1rem; }
+    .nav-inner { gap: .8rem; }
+    .nav a { font-size: .8rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#overview">项目概况</a>
+    <a href="#courses">支教课程</a>
+    <a href="#heritage">非遗体验</a>
+    <a href="#typhoon">台风应急</a>
+    <a href="#research">调研成果</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>鹃湖毓秀共莒溪</h1>
+    <p class="subtitle">浙江大学国际联合学院赴温州苍南暑期社会实践</p>
+    <p class="meta">2025 年 7 月 · 浙江省温州市苍南县莒溪镇</p>
+  </div>
+  <div class="scroll-hint">↓ 向下滚动</div>
+</header>
+
+<!-- Overview -->
+<section id="overview">
+  <div class="section-inner">
+    <div class="section-label">项目概况</div>
+    <h2 class="section-title">一次支教，两条主线</h2>
+    <p class="section-text">2025 年 7 月 5 日至 13 日，浙江大学国际联合学院（海宁国际校区）19 名同学组成社会实践团，赴浙江省温州市苍南县莒溪镇，与莒溪小学联合开展暑期科学技术夏令营。活动以<b>支教</b>与<b>调研</b>"双线并行"：主线为涵盖生理健康、生态探秘、工程能源三大方向的科技夏令营；支线开展普通话推广、非遗手工体验、读书分享会等多元活动。同步深入走访调研当地乡村教育、老龄化现状与文旅产业发展。</p>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-num">9</div><div class="stat-label">天实践时长</div></div>
+      <div class="stat"><div class="stat-num">19</div><div class="stat-label">团队成员</div></div>
+      <div class="stat"><div class="stat-num">55+</div><div class="stat-label">参与学生</div></div>
+      <div class="stat"><div class="stat-num">3</div><div class="stat-label">主题班级</div></div>
+      <div class="stat"><div class="stat-num">3.3万+</div><div class="stat-label">媒体报道阅读量</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Courses -->
+<section id="courses" style="background:#fff;">
+  <div class="section-inner">
+    <div class="section-label">支教课程</div>
+    <h2 class="section-title">三大主题班级，播种科学梦想</h2>
+    <p class="section-text">夏令营围绕"探索与成长"核心理念，开设生理健康、生态探秘、工程能源三大主题班。每班配有三名志愿者老师，采用"理论讲解 + 动手实践"的教学模式，让孩子们在体验中学习、在动手中成长。</p>
+
+    <div class="course-grid">
+      <div class="course-card">
+        <img src="images/04-physiology-class.jpg" alt="生理健康课">
+        <div class="card-body">
+          <h3>生理健康班</h3>
+          <p>由 ZJE（浙江大学爱丁堡大学联合学院）同学设计。基于人体系统分类，开设认识人体、呼吸系统、消化系统、循环系统、运动系统、神经系统六大模块。将身体比作"会走路的大房子"——头部是"智慧总部"，心脏是"小水泵"，脊柱是"骨头龙"，用形象类比让小学生建立身体结构的具象化认知。配套人体模型拼接、健康习惯模拟演练、疾病判断小游戏等实践环节。</p>
+        </div>
+      </div>
+      <div class="course-card">
+        <img src="images/05-ecology-class.jpeg" alt="生态探秘课">
+        <div class="card-body">
+          <h3>生态探秘班</h3>
+          <p>依托苍南本地自然资源，从生态系统初探、森林生态、水循环、生物多样性、食物链与食物网到环境保护，构建从宏观到微观的完整知识体系。实践环节中，孩子们用放大镜观察土壤生物、制作生态瓶模拟微型生态系统、通过角色扮演体验食物链中的捕食关系，在游戏中领悟"万物相连"的生态智慧。</p>
+        </div>
+      </div>
+      <div class="course-card">
+        <img src="images/06-engineering-class.jpg" alt="工程能源课">
+        <div class="card-body">
+          <h3>工程能源班</h3>
+          <p>由 ZJUI（浙江大学伊利诺伊大学厄巴纳香槟校区联合学院）同学设计。课程涵盖桥梁建筑、空气动力学、风力/水力/太阳能发电等实践项目。孩子们用吸管搭建桥梁模型，组装橡筋动力飞机在操场上试飞，亲手制作风力发电模型点亮 LED 灯泡。一个五年级孩子兴奋地说："原来我们苍南海边那么多大风车不只是好看，它们真的能发电给我们用！"</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:3rem; color:#1a3a5c;">选修课程</h3>
+    <div class="photo-grid">
+      <div>
+        <img src="images/08-sports.jpeg" alt="体育运动">
+        <p class="photo-caption">课间足球赛，师生同场竞技</p>
+      </div>
+      <div>
+        <img src="images/03-first-day.jpeg" alt="开营第一天">
+        <p class="photo-caption">夏令营第一天，赵老师在图书馆说明安排</p>
+      </div>
+    </div>
+    <p class="section-text" style="margin-top:1rem;">除三大主题班外，夏令营还开设了<b>读书分享会</b>——团队成员为孩子们介绍《女巫》《荷塘月色》《茶馆》等经典文学作品，并将书本赠送给孩子们；<b>"石榴花开"普通话课堂</b>——联合温州职业技术大学，以绕口令、角色扮演等生动形式推广普通话；以及<b>排球、足球等运动课程</b>，让孩子们在运动中学会团队合作。</p>
+  </div>
+</section>
+
+<!-- Cultural Heritage -->
+<section id="heritage">
+  <div class="section-inner">
+    <div class="section-label">非遗体验</div>
+    <h2 class="section-title">以蓝为墨，织染童心</h2>
+    <p class="section-text">在兴趣课中，我们带着温州<b>蓝夹缬</b>与传统<b>扎染</b>两项非遗技艺走进课堂。蓝夹缬是浙南地区传承千年的传统印染技艺，以雕花木板夹布浸染靛蓝，纹样细腻精美，曾是当地女儿出嫁时"一床蓝夹缬被，一世幸福意"的嫁妆之选。</p>
+    <p class="section-text">当孩子们看到蓝夹缬被面上《白兔记》的戏曲纹样、扎染布料上"像云朵""像烟花"的图案时，惊叹连连："老师，这些花纹是怎么弄出来的呀？"实践课上，孩子们用橡皮筋、玻璃珠扎出各式花样，将白布浸入靛蓝染缸，亲眼见证白色布料慢慢变成深邃的蓝，再小心翼翼地打开——当花纹浮现的瞬间，教室里爆发出阵阵欢呼。</p>
+
+    <div class="quote-block">
+      <blockquote>"今天我学会了扎染和蓝夹缬，原来我们的爷爷奶奶、太爷爷太奶奶用的布，是这么难染出来的。这些蓝色好漂亮，我要好好保存我的手帕，因为这是我自己做的，也是我们中国的手艺！"</blockquote>
+      <p class="attribution">—— 一位孩子在课后日记中写道</p>
+    </div>
+
+    <p class="section-text">这次非遗手工体验课，与其说是我们教孩子们手艺，不如说是孩子们让我们看到了非遗最本真的魅力——它不是高高在上的"遗产"，而是让双手创造美好、让心灵感受文化温度的"魔法"。</p>
+  </div>
+</section>
+
+<!-- Typhoon -->
+<section id="typhoon" style="background:#fff;">
+  <div class="section-inner">
+    <div class="section-label">台风应急</div>
+    <h2 class="section-title">当"丹娜丝"来袭——一堂意外的"乡土课"</h2>
+    <p class="section-text">2025 年 7 月 7 日晚，强台风"丹娜丝"逼近苍南县。镇政府提前启动应急响应，莒溪小学紧急启用为避灾安置点。原计划的教学被迫中断，我们立即启动应急预案：将孩子们安全送回家后，配合校方清理教室、安顿转移而来的老人与幼儿，协助分发物资、安抚群众情绪。</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <h4>7 月 7 日 16:00</h4>
+        <p>周边低洼村落村民陆续前来避灾。团队将夏令营学生安全送至家长手中后，配合校方安置老人与幼儿至安全区域。</p>
+      </div>
+      <div class="tl-item">
+        <h4>7 月 7 日 晚间</h4>
+        <p>教室改造的临时避灾点里，团队成员变身志愿者，协助发放晚饭和饮用水。综合各班教学进度，整理出多套应对不同停课时长的备用课表。</p>
+      </div>
+      <div class="tl-item">
+        <h4>7 月 8 日</h4>
+        <p>台风过境，风雨持续。团队坚守校内，不出校不添乱。厨房里三位同学用有限食材自己做饭，在困难中互相照应。</p>
+      </div>
+      <div class="tl-item">
+        <h4>7 月 9 日 上午</h4>
+        <p>气象警报解除。团队协助校方组织人员清点与离开，整理残留物资，配合村干部统计避灾人员情况。支教课程恢复正常。</p>
+      </div>
+    </div>
+
+    <div class="photo-grid">
+      <div>
+        <img src="images/09-typhoon-aid.jpg" alt="台风避灾点发放午饭">
+        <p class="photo-caption">教室改造的临时避灾点，汤老师变身志愿者发放午饭</p>
+      </div>
+      <div>
+        <img src="images/10-typhoon-shelter.jpeg" alt="安抚避灾老人">
+        <p class="photo-caption">队员安抚因台风转移至莒溪小学的老人</p>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <blockquote>这场意外的"乡土课"，让我们第一次如此近距离地触摸到基层治理的脉搏。台风过后，我们基于亲身经历采访了莒溪应急站站长，深入了解基层防汛防台"1833"联合指挥体系，形成了对乡村应急机制的实地观察报告。</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- Research -->
+<section id="research">
+  <div class="section-inner">
+    <div class="section-label">调研成果</div>
+    <h2 class="section-title">深入乡村，看见真实</h2>
+    <p class="section-text">在支教的同时，团队围绕<b>乡村教育</b>、<b>老龄化现状</b>、<b>文旅产业</b>三个方向开展系统调研。通过入户家访、专项访谈、问卷调查等方式，走访 18 个学生家庭和多个村落，产出调研论文两篇，提交给当地政府作为决策参考。</p>
+
+    <div class="photo-grid">
+      <div>
+        <img src="images/11-home-visit.jpg" alt="家访">
+        <p class="photo-caption">家访中与学生家长深入交流</p>
+      </div>
+      <div>
+        <img src="images/12-elderly-visit.jpg" alt="走访老人">
+        <p class="photo-caption">走访坳下村老人，了解生活现状</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:2.5rem; color:#1a3a5c;">教育调研核心发现</h3>
+    <p class="section-text">调研发现，莒溪镇乡村教育面临"<b>硬件升级与生源流失并存</b>"的结构性矛盾。小学硬件设施已达到县域先进水平——教学楼翻新、塑胶操场、"班班通"多媒体全覆盖——但班级配置却从"各年级 5-6 个班"缩减至"每年级仅 1 个班"。"一镇一校"格局的背后，是优质师资"引不进、留不住"的困境与劳动力外流导致的教育选择变化。留守儿童比例高企，隔代监护普遍，家庭教育的缺位使学校承担了远超教学范畴的育人压力。</p>
+
+    <h3 style="margin-top:2rem; color:#1a3a5c;">老龄化调研</h3>
+    <p class="section-text">团队走访莒溪镇及直坑村等周边村落，发现两地老人生活基本稳定，但存在医疗保障不足（直坑医保年报销限额仅 1 万元）、交通出行不便（山区公交班次少、容量小）、精神文化生活匮乏等共性问题。结合乡村振兴政策，团队提出了强化医疗资源下沉、完善基础设施、丰富村集体文化活动等针对性建议。</p>
+  </div>
+</section>
+
+<!-- Closing -->
+<section style="background:#fff;">
+  <div class="section-inner">
+    <div class="section-label">宣传与影响</div>
+    <h2 class="section-title">让更多人听见乡村的声音</h2>
+    <p class="section-text">实践期间，团队微信公众号"鹃湖毓秀共莒溪"累计发布推文 14 篇，涵盖夏令营动态与调研报道。苍南地方官方媒体"看苍南"发表《青春闪耀溪山间》一文，单篇阅读量<b>3.3 万+</b>。</p>
+    <p class="section-text">浙江大学国际联合学院与莒溪镇的结对合作机制已延续至第四年。自 2022 年起，"鹃湖毓秀共莒溪"团队便扎根苍南，从全貌了解，到医药特色，再到产业融合——每一届团队在前人基础上深化实践，持续为当地乡村振兴贡献青年思考。</p>
+
+    <div class="quote-block" style="margin-top:3rem;">
+      <blockquote>"老师，你让我认识到大学是一个非常好的地方，我很期待。"</blockquote>
+      <p class="attribution">—— 告别那天，一个孩子在信中写道</p>
+    </div>
+
+    <p class="section-text" style="margin-top:2rem;">本质上，我们只是带着热情走向莒溪的普通大学生，想着把自己看到的世界、学到的知识科普给小镇上的孩子们；同时也想走出校园，看看真实的世界，那些日常的生活，那些最朴实的人们。但其实，在这个过程中——我们所教的孩子、我们所采访的人们——带给我们的，远远比我们带给他们的多得多。</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>浙江大学国际联合学院（海宁国际校区）· 鹃湖毓秀共莒溪社会实践团 · 2025 年 7 月</p>
+  <p style="margin-top:.5rem;">项目成员：王鹏基（队长）、陈中瑜、丁晨洋、郭嘉琪、黄知之、赖伟杰、李正仪、李子木、刘同桐、陆崇彦、任致和、沈伊扬、汤昊橙、王晨宇、王惠童、虞明朗、张茹涵、赵鸿硕、赵一先、郑莞琪</p>
+  <p style="margin-top:.5rem;"><a href="https://github.com/pengji-king">pengji-king @ GitHub</a></p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+  <img src="" alt="" id="lightbox-img">
+</div>
+
+<script>
+// Lightbox
+document.querySelectorAll('.photo-grid img, .course-card img').forEach(img => {
+  img.addEventListener('click', e => {
+    e.stopPropagation();
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = img.src;
+    lb.classList.add('active');
+  });
+});
+
+// Nav scroll effect
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 80);
+});
+</script>
+
+</body>
+</html>
